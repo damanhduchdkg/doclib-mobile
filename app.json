@@ -1,21 +1,41 @@
 {
   "expo": {
-    "name": "doclib-mobile",
+    "name": "Adsun Academy",
     "slug": "doclib-mobile",
+    "owner": "damanhduchdkg",
+    "privacy": "public",
+
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/adsun-academy-icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
+
+    "runtimeVersion": { "policy": "sdkVersion" },
+    "updates": {
+      "url": "https://u.expo.dev/a6cd61b6-9827-4736-af8c-b1252ab95f53",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
     },
+
+    "scheme": "adsunacademy",
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.adsun.adacademy",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+
     "android": {
+      "package": "com.adsun.adacademy",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -23,8 +43,17 @@
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+
+    "assetBundlePatterns": ["**/*"],
+
+    "extra": {
+      "eas": {
+        "projectId": "a6cd61b6-9827-4736-af8c-b1252ab95f53"
+      }
     }
   }
 }
